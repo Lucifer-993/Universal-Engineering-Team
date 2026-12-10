@@ -65,3 +65,13 @@ python tools/prepare_github_release.py --project C:\path\to\project --repo owner
 
 The publisher refuses publication when it finds potential secrets/private-key material.
 
+
+---
+
+## 💖 Support the Developer & Keep It Free
+
+If this toolbox saved your billable hours and improved your workflow, consider supporting development and future maintenance:
+
+* **Developer:** Ashapura Digitals ([https://bhashya.in/ad](https://bhashya.in/ad))
+* **UPI / Support ID:** `sb8045@kotak` (or scan the QR directly inside the app!)
+
