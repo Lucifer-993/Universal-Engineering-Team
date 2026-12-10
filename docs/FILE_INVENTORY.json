@@ -1,0 +1,1401 @@
+﻿{
+    "generated_by":  "Universal AI Engineering Team integration",
+    "package_count":  2,
+    "total_files":  272,
+    "file_types":  [
+                       {
+                           "extension":  "md",
+                           "count":  209
+                       },
+                       {
+                           "extension":  "json",
+                           "count":  36
+                       },
+                       {
+                           "extension":  "py",
+                           "count":  14
+                       },
+                       {
+                           "extension":  "pyc",
+                           "count":  9
+                       },
+                       {
+                           "extension":  "ps1",
+                           "count":  1
+                       },
+                       {
+                           "extension":  "sh",
+                           "count":  1
+                       },
+                       {
+                           "extension":  "none",
+                           "count":  1
+                       },
+                       {
+                           "extension":  "toml",
+                           "count":  1
+                       }
+                   ],
+    "files":  [
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/docs/ARCHITECTURE.md",
+                      "bytes":  1313,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/docs/INSTALLATION.md",
+                      "bytes":  1231,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/docs/MERGE_CONTRACT.md",
+                      "bytes":  1327,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/agents/nexus-book-editor.md",
+                      "bytes":  774,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/agents/nexus-creative-writer.md",
+                      "bytes":  770,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/agents/nexus-debugger.md",
+                      "bytes":  692,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/agents/nexus-documentation-engineer.md",
+                      "bytes":  562,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/agents/nexus-orchestrator.md",
+                      "bytes":  480,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/agents/nexus-python-product-engineer.md",
+                      "bytes":  858,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/agents/nexus-release-engineer.md",
+                      "bytes":  682,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/agents/nexus-research-synthesizer.md",
+                      "bytes":  628,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/agents/nexus-rust-transition-engineer.md",
+                      "bytes":  746,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/agents/nexus-security-reviewer.md",
+                      "bytes":  716,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/agents/nexus-solution-architect.md",
+                      "bytes":  712,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/agents/nexus-test-engineer.md",
+                      "bytes":  624,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/agents/nexus-web-engineer.md",
+                      "bytes":  868,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/skills/api-contract-design/SKILL.md",
+                      "bytes":  394,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/skills/character-continuity/SKILL.md",
+                      "bytes":  425,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/skills/debugging-evidence/SKILL.md",
+                      "bytes":  380,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/skills/dependency-hygiene/SKILL.md",
+                      "bytes":  404,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/skills/fiction-development/SKILL.md",
+                      "bytes":  424,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/skills/frontend-interaction/SKILL.md",
+                      "bytes":  450,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/skills/line-editing-style/SKILL.md",
+                      "bytes":  402,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/skills/nonfiction-book-architecture/SKILL.md",
+                      "bytes":  419,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/skills/php-secure-patterns/SKILL.md",
+                      "bytes":  482,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/skills/poetry-workshop/SKILL.md",
+                      "bytes":  381,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/skills/portable-python-packaging/SKILL.md",
+                      "bytes":  471,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/skills/python-data-safety/SKILL.md",
+                      "bytes":  404,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/skills/python-gui-architecture/SKILL.md",
+                      "bytes":  439,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/skills/python-performance/SKILL.md",
+                      "bytes":  412,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/skills/release-checklist/SKILL.md",
+                      "bytes":  371,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/skills/responsive-ui-system/SKILL.md",
+                      "bytes":  454,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/skills/rust-readiness/SKILL.md",
+                      "bytes":  431,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/skills/scene-craft/SKILL.md",
+                      "bytes":  396,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/skills/security-threat-model/SKILL.md",
+                      "bytes":  393,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/skills/source-grounded-research/SKILL.md",
+                      "bytes":  406,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/skills/sql-schema-migrations/SKILL.md",
+                      "bytes":  465,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/skills/technical-documentation/SKILL.md",
+                      "bytes":  408,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/skills/test-pyramid/SKILL.md",
+                      "bytes":  411,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/opencode/skills/web-project-audit/SKILL.md",
+                      "bytes":  466,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/orchestrator/project_memory_template.md",
+                      "bytes":  528,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/orchestrator/router.md",
+                      "bytes":  1673,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/orchestrator/token_policy.md",
+                      "bytes":  1246,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/PACK_MANIFEST.json",
+                      "bytes":  2560,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/README.md",
+                      "bytes":  2063,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/rules/00-global.md",
+                      "bytes":  530,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/rules/10-web.md",
+                      "bytes":  339,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/rules/20-python.md",
+                      "bytes":  311,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/rules/30-writing.md",
+                      "bytes":  312,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/sources/github_sources.json",
+                      "bytes":  2967,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/sources/IMPORT_REVIEW_TEMPLATE.md",
+                      "bytes":  509,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/tests/acceptance_matrix.md",
+                      "bytes":  990,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE_NEXUS_INDEPENDENT_PACK_v0.1.0/tools/nexus.py",
+                      "bytes":  2685,
+                      "extension":  "py"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/bundles/book-publishing/bundle.json",
+                      "bytes":  1044,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/bundles/complete-suite/README.md",
+                      "bytes":  181,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/bundles/core-pack/bundle.json",
+                      "bytes":  884,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/bundles/creative-writing/bundle.json",
+                      "bytes":  1089,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/bundles/desktop-software/bundle.json",
+                      "bytes":  998,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/bundles/php-sql/bundle.json",
+                      "bytes":  851,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/bundles/python-development/bundle.json",
+                      "bytes":  1011,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/bundles/quality-assurance/bundle.json",
+                      "bytes":  913,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/bundles/rust-engineering/bundle.json",
+                      "bytes":  756,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/bundles/web-development/bundle.json",
+                      "bytes":  1020,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/CHANGELOG.md",
+                      "bytes":  251,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/config/models.example.json",
+                      "bytes":  925,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/config/settings.example.json",
+                      "bytes":  428,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/docs/ARCHITECTURE.md",
+                      "bytes":  850,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/docs/ROADMAP.md",
+                      "bytes":  535,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/docs/SECURITY.md",
+                      "bytes":  527,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/evaluations/coding/tasks.json",
+                      "bytes":  916,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/evaluations/creative-writing/tasks.json",
+                      "bytes":  662,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/evaluations/publishing/tasks.json",
+                      "bytes":  358,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/evaluations/python/tasks.json",
+                      "bytes":  614,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/evaluations/rust/tasks.json",
+                      "bytes":  356,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/evaluations/SCORING.md",
+                      "bytes":  650,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/evaluations/web/tasks.json",
+                      "bytes":  599,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/LICENSE",
+                      "bytes":  137,
+                      "extension":  "none"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/opencode.example.json",
+                      "bytes":  418,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/opencode_x/__init__.py",
+                      "bytes":  22,
+                      "extension":  "py"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/opencode_x/__pycache__/__init__.cpython-313.pyc",
+                      "bytes":  166,
+                      "extension":  "pyc"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/opencode_x/__pycache__/classifier.cpython-313.pyc",
+                      "bytes":  3377,
+                      "extension":  "pyc"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/opencode_x/__pycache__/model_router.cpython-313.pyc",
+                      "bytes":  2139,
+                      "extension":  "pyc"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/opencode_x/__pycache__/models.cpython-313.pyc",
+                      "bytes":  1804,
+                      "extension":  "pyc"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/opencode_x/__pycache__/planner.cpython-313.pyc",
+                      "bytes":  2928,
+                      "extension":  "pyc"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/opencode_x/__pycache__/registry.cpython-313.pyc",
+                      "bytes":  3223,
+                      "extension":  "pyc"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/opencode_x/__pycache__/skill_factory.cpython-313.pyc",
+                      "bytes":  1705,
+                      "extension":  "pyc"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/opencode_x/adapter.py",
+                      "bytes":  1535,
+                      "extension":  "py"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/opencode_x/classifier.py",
+                      "bytes":  2142,
+                      "extension":  "py"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/opencode_x/cli.py",
+                      "bytes":  1246,
+                      "extension":  "py"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/opencode_x/model_router.py",
+                      "bytes":  1276,
+                      "extension":  "py"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/opencode_x/models.py",
+                      "bytes":  710,
+                      "extension":  "py"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/opencode_x/planner.py",
+                      "bytes":  1802,
+                      "extension":  "py"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/opencode_x/registry.py",
+                      "bytes":  1205,
+                      "extension":  "py"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/opencode_x/skill_factory.py",
+                      "bytes":  1164,
+                      "extension":  "py"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/PACK_CONTENTS.json",
+                      "bytes":  480,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/prompts/master-orchestrator.md",
+                      "bytes":  1580,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/pyproject.toml",
+                      "bytes":  374,
+                      "extension":  "toml"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/README.md",
+                      "bytes":  3011,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/creative/book-designer.md",
+                      "bytes":  1055,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/creative/character-architect.md",
+                      "bytes":  1081,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/creative/continuity-editor.md",
+                      "bytes":  1079,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/creative/copy-editor.md",
+                      "bytes":  1033,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/creative/creative-director.md",
+                      "bytes":  1089,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/creative/developmental-editor.md",
+                      "bytes":  1084,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/creative/dialogue-specialist.md",
+                      "bytes":  1077,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/creative/ebook-publisher.md",
+                      "bytes":  1047,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/creative/idea-generator.md",
+                      "bytes":  1072,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/creative/literary-editor.md",
+                      "bytes":  1079,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/creative/nonfiction-writer.md",
+                      "bytes":  1041,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/creative/novelist.md",
+                      "bytes":  1072,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/creative/plot-architect.md",
+                      "bytes":  1068,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/creative/poet.md",
+                      "bytes":  1054,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/creative/proofreader.md",
+                      "bytes":  1067,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/creative/research-writer.md",
+                      "bytes":  1071,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/creative/scriptwriter.md",
+                      "bytes":  1050,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/creative/short-story-writer.md",
+                      "bytes":  1064,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/creative/technical-writer.md",
+                      "bytes":  1058,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/creative/world-builder.md",
+                      "bytes":  1075,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/orchestration/master-orchestrator.md",
+                      "bytes":  1091,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/orchestration/model-router.md",
+                      "bytes":  1094,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/orchestration/task-planner.md",
+                      "bytes":  1102,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/orchestration/workflow-coordinator.md",
+                      "bytes":  1084,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/python_desktop/desktop-architect.md",
+                      "bytes":  1079,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/python_desktop/exe-builder.md",
+                      "bytes":  1067,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/python_desktop/installer-engineer.md",
+                      "bytes":  1074,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/python_desktop/python-api-specialist.md",
+                      "bytes":  1077,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/python_desktop/python-architect.md",
+                      "bytes":  1084,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/python_desktop/python-automation-specialist.md",
+                      "bytes":  1076,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/python_desktop/python-database-specialist.md",
+                      "bytes":  1052,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/python_desktop/python-developer.md",
+                      "bytes":  1052,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/python_desktop/python-gui-developer.md",
+                      "bytes":  1082,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/python_desktop/release-engineer.md",
+                      "bytes":  1080,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/python_desktop/rust-engineer.md",
+                      "bytes":  1067,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/python_desktop/software-tester.md",
+                      "bytes":  1059,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/python_desktop/windows-specialist.md",
+                      "bytes":  1072,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/quality/code-reviewer.md",
+                      "bytes":  1071,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/quality/debugger.md",
+                      "bytes":  1060,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/quality/security-auditor.md",
+                      "bytes":  1074,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/quality/test-architect.md",
+                      "bytes":  1068,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/web/accessibility-specialist.md",
+                      "bytes":  1084,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/web/api-specialist.md",
+                      "bytes":  1034,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/web/backend-specialist.md",
+                      "bytes":  1076,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/web/browser-tester.md",
+                      "bytes":  1072,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/web/css-specialist.md",
+                      "bytes":  1092,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/web/frontend-specialist.md",
+                      "bytes":  1051,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/web/html-specialist.md",
+                      "bytes":  1043,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/web/javascript-specialist.md",
+                      "bytes":  1065,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/web/performance-specialist.md",
+                      "bytes":  1078,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/web/php-specialist.md",
+                      "bytes":  1048,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/web/seo-specialist.md",
+                      "bytes":  1056,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/web/sql-specialist.md",
+                      "bytes":  1050,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/web/ui-ux-specialist.md",
+                      "bytes":  1084,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/web/web-architect.md",
+                      "bytes":  1051,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/agents/web/web-security-specialist.md",
+                      "bytes":  1069,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/index.json",
+                      "bytes":  80964,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/rules/code-quality.md",
+                      "bytes":  344,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/rules/creative-consistency.md",
+                      "bytes":  333,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/rules/desktop-security.md",
+                      "bytes":  352,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/rules/global-efficiency.md",
+                      "bytes":  368,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/rules/php-sql-security.md",
+                      "bytes":  346,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/rules/project-change-management.md",
+                      "bytes":  359,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/rules/publishing-quality.md",
+                      "bytes":  338,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/rules/python-standards.md",
+                      "bytes":  349,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/rules/research-integrity.md",
+                      "bytes":  351,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/rules/rust-migration.md",
+                      "bytes":  351,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/rules/testing-verification.md",
+                      "bytes":  347,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/rules/web-standards.md",
+                      "bytes":  363,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/books-publishing/childrens-book-writing/SKILL.md",
+                      "bytes":  1395,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/books-publishing/docx-production/SKILL.md",
+                      "bytes":  1367,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/books-publishing/epub-production/SKILL.md",
+                      "bytes":  1367,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/books-publishing/nonfiction-writing/SKILL.md",
+                      "bytes":  1379,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/books-publishing/pdf-production/SKILL.md",
+                      "bytes":  1363,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/books-publishing/poetry-craft/SKILL.md",
+                      "bytes":  1355,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/books-publishing/research-synthesis/SKILL.md",
+                      "bytes":  1379,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/books-publishing/technical-book-writing/SKILL.md",
+                      "bytes":  1395,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/core-engineering/codebase-exploration/SKILL.md",
+                      "bytes":  1387,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/core-engineering/debugging/SKILL.md",
+                      "bytes":  1343,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/core-engineering/git-workflows/SKILL.md",
+                      "bytes":  1359,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/core-engineering/refactoring/SKILL.md",
+                      "bytes":  1351,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/core-engineering/requirements-analysis/SKILL.md",
+                      "bytes":  1391,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/core-engineering/software-architecture/SKILL.md",
+                      "bytes":  1391,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/core-engineering/technical-documentation/SKILL.md",
+                      "bytes":  1399,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/core-engineering/test-driven-development/SKILL.md",
+                      "bytes":  1399,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/creative-writing/character-development/SKILL.md",
+                      "bytes":  1391,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/creative-writing/concept-development/SKILL.md",
+                      "bytes":  1383,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/creative-writing/dialogue-writing/SKILL.md",
+                      "bytes":  1371,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/creative-writing/plot-design/SKILL.md",
+                      "bytes":  1351,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/creative-writing/scene-craft/SKILL.md",
+                      "bytes":  1351,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/creative-writing/story-structure/SKILL.md",
+                      "bytes":  1367,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/creative-writing/voice-consistency/SKILL.md",
+                      "bytes":  1375,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/creative-writing/worldbuilding/SKILL.md",
+                      "bytes":  1359,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/desktop-rust/nuitka-packaging/SKILL.md",
+                      "bytes":  1371,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/desktop-rust/portable-app-design/SKILL.md",
+                      "bytes":  1383,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/desktop-rust/pyinstaller-packaging/SKILL.md",
+                      "bytes":  1391,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/desktop-rust/pyside6-development/SKILL.md",
+                      "bytes":  1383,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/desktop-rust/python-to-rust-migration/SKILL.md",
+                      "bytes":  1403,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/desktop-rust/rust-python-interop/SKILL.md",
+                      "bytes":  1383,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/desktop-rust/tkinter-development/SKILL.md",
+                      "bytes":  1383,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/desktop-rust/windows-api-integration/SKILL.md",
+                      "bytes":  1399,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/html-css/browser-compatibility/SKILL.md",
+                      "bytes":  1391,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/html-css/css-animations/SKILL.md",
+                      "bytes":  1363,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/html-css/css-grid-flexbox/SKILL.md",
+                      "bytes":  1371,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/html-css/design-systems/SKILL.md",
+                      "bytes":  1363,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/html-css/html-validation/SKILL.md",
+                      "bytes":  1367,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/html-css/responsive-css/SKILL.md",
+                      "bytes":  1363,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/html-css/semantic-html/SKILL.md",
+                      "bytes":  1359,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/html-css/web-accessibility/SKILL.md",
+                      "bytes":  1375,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/javascript/async-javascript/SKILL.md",
+                      "bytes":  1371,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/javascript/dom-programming/SKILL.md",
+                      "bytes":  1367,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/javascript/frontend-state/SKILL.md",
+                      "bytes":  1363,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/javascript/javascript-debugging/SKILL.md",
+                      "bytes":  1387,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/javascript/javascript-modules/SKILL.md",
+                      "bytes":  1379,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/javascript/javascript-performance/SKILL.md",
+                      "bytes":  1395,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/javascript/modern-javascript/SKILL.md",
+                      "bytes":  1375,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/javascript/typescript-basics/SKILL.md",
+                      "bytes":  1375,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/literary-editing/continuity-management/SKILL.md",
+                      "bytes":  1391,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/literary-editing/copy-editing/SKILL.md",
+                      "bytes":  1355,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/literary-editing/developmental-editing/SKILL.md",
+                      "bytes":  1391,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/literary-editing/line-editing/SKILL.md",
+                      "bytes":  1355,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/literary-editing/narrative-pacing/SKILL.md",
+                      "bytes":  1371,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/literary-editing/originality-review/SKILL.md",
+                      "bytes":  1379,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/literary-editing/proofreading/SKILL.md",
+                      "bytes":  1355,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/literary-editing/tone-management/SKILL.md",
+                      "bytes":  1367,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/php-sql/mysql-engineering/SKILL.md",
+                      "bytes":  1375,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/php-sql/php-architecture/SKILL.md",
+                      "bytes":  1371,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/php-sql/php-oop/SKILL.md",
+                      "bytes":  1335,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/php-sql/php-pdo/SKILL.md",
+                      "bytes":  1335,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/php-sql/postgresql-engineering/SKILL.md",
+                      "bytes":  1395,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/php-sql/rest-api-design/SKILL.md",
+                      "bytes":  1367,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/php-sql/secure-authentication/SKILL.md",
+                      "bytes":  1391,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/php-sql/sql-query-optimization/SKILL.md",
+                      "bytes":  1395,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/python/python-api-integration/SKILL.md",
+                      "bytes":  1395,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/python/python-architecture/SKILL.md",
+                      "bytes":  1383,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/python/python-async/SKILL.md",
+                      "bytes":  1355,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/python/python-automation/SKILL.md",
+                      "bytes":  1375,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/python/python-packaging/SKILL.md",
+                      "bytes":  1371,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/python/python-profiling/SKILL.md",
+                      "bytes":  1371,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/python/python-testing/SKILL.md",
+                      "bytes":  1363,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/python/python-type-hints/SKILL.md",
+                      "bytes":  1375,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/software-production/application-security/SKILL.md",
+                      "bytes":  1387,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/software-production/database-design/SKILL.md",
+                      "bytes":  1367,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/software-production/deployment-readiness/SKILL.md",
+                      "bytes":  1387,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/software-production/logging-observability/SKILL.md",
+                      "bytes":  1391,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/software-production/performance-engineering/SKILL.md",
+                      "bytes":  1399,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/software-production/product-requirements/SKILL.md",
+                      "bytes":  1387,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/software-production/release-engineering/SKILL.md",
+                      "bytes":  1383,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/skills/software-production/ux-design/SKILL.md",
+                      "bytes":  1343,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/tools/catalog.json",
+                      "bytes":  4770,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/workflows/api-automation.json",
+                      "bytes":  1292,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/workflows/book-editing-publishing.json",
+                      "bytes":  1379,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/workflows/bugfix-refactor.json",
+                      "bytes":  1200,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/workflows/nonfiction-technical-book.json",
+                      "bytes":  1491,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/workflows/novel-production.json",
+                      "bytes":  1504,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/workflows/php-sql-application.json",
+                      "bytes":  1423,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/workflows/poetry-short-story.json",
+                      "bytes":  1170,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/workflows/portable-exe-packaging.json",
+                      "bytes":  1428,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/workflows/python-desktop-production.json",
+                      "bytes":  1530,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/workflows/python-rust-optimization.json",
+                      "bytes":  1435,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/workflows/web-saas-production.json",
+                      "bytes":  1638,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/registry/workflows/website-production.json",
+                      "bytes":  1582,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/schemas/resource.schema.json",
+                      "bytes":  746,
+                      "extension":  "json"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/scripts/install/install_unix.sh",
+                      "bytes":  257,
+                      "extension":  "sh"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/scripts/install/install_windows.ps1",
+                      "bytes":  389,
+                      "extension":  "ps1"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/scripts/package_bundle.py",
+                      "bytes":  908,
+                      "extension":  "py"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/scripts/validate_pack.py",
+                      "bytes":  1065,
+                      "extension":  "py"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/templates/project-brief.md",
+                      "bytes":  169,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/templates/story-bible.md",
+                      "bytes":  221,
+                      "extension":  "md"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/tests/__pycache__/test_planner.cpython-313.pyc",
+                      "bytes":  3462,
+                      "extension":  "pyc"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/tests/__pycache__/test_skill_factory.cpython-313.pyc",
+                      "bytes":  1725,
+                      "extension":  "pyc"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/tests/test_planner.py",
+                      "bytes":  1365,
+                      "extension":  "py"
+                  },
+                  {
+                      "path":  "OPENCODE-X-Complete-Pack-v1.0.0/tests/test_skill_factory.py",
+                      "bytes":  595,
+                      "extension":  "py"
+                  },
+                  {
+                      "path":  "Prompt or plan.md",
+                      "bytes":  10961,
+                      "extension":  "md"
+                  }
+              ]
+}

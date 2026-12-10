@@ -1,0 +1,29 @@
+name: Create release archive
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate
+        run: python tools/validate_unified_pack.py --root .
+      - name: Build archive
+        run: |
+          python -c "import pathlib, zipfile; z=zipfile.ZipFile('Universal-Engineering-Team.zip','w',zipfile.ZIP_DEFLATED); [z.write(p,p.as_posix()) for p in pathlib.Path('.').rglob('*') if p.is_file() and '.git' not in p.parts and not p.name.endswith('.zip')]; z.close()"
+      - name: Upload release asset
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: Universal-Engineering-Team.zip

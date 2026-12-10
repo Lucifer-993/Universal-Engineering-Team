@@ -1,0 +1,22 @@
+name: Bug report
+description: Report a package, validator or installation problem
+labels: ["bug"]
+body:
+  - type: textarea
+    attributes:
+      label: Problem
+      description: What happened and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Environment
+      description: VS Code/OpenCode version, OS and installation method.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Reproduction
+      description: Exact commands and minimal project fixture.
+    validations:
+      required: true

@@ -1,0 +1,16 @@
+name: Feature request
+description: Request a new workflow or specialist capability
+labels: ["enhancement"]
+body:
+  - type: textarea
+    attributes:
+      label: Use case
+      description: Explain the project type and expected outcome.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Acceptance criteria
+      description: What evidence would prove the feature works?
+    validations:
+      required: true
