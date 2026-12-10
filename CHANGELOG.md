@@ -9,3 +9,7 @@
 - Added GitHub and OpenCode installation guidance.
 - Added project auditor and portable Python build preview.
 
+## Unreleased
+- Added GitHub Deployment Readiness skill and prompt.
+- Added deterministic repository/release preparation and explicit-confirmation publisher.
+

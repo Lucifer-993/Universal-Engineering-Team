@@ -18,6 +18,7 @@ source-grounded-research and debugging-evidence.
 - project-auditing
 - end-to-end-testing
 - exe-portable-packaging
+- github-deployment-readiness
 
 Each skill is an independently readable `SKILL.md` folder under `.github/skills/`.
 

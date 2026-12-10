@@ -17,4 +17,5 @@
 - `browser-testing`: responsive and accessibility verification
 - `exe-packaging`: standalone and portable releases
 - `e2e-browser`: complete browser workflow verification
+- `github-release`: repository, CI and release readiness
 

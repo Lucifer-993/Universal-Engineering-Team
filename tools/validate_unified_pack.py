@@ -28,16 +28,16 @@ def validate(root):
             fail(errors, f"Missing required file: {path.relative_to(root)}")
 
     agent_files = sorted((root / ".github" / "agents").glob("*.agent.md"))
-    if len(agent_files) < 17:
-        fail(errors, f"Expected at least 17 custom agents; found {len(agent_files)}")
+    if len(agent_files) < 18:
+        fail(errors, f"Expected at least 18 custom agents; found {len(agent_files)}")
     for path in agent_files:
         text = path.read_text(encoding="utf-8")
         if "description:" not in text[:200]:
             fail(errors, f"Agent lacks description frontmatter: {path.relative_to(root)}")
 
     prompt_files = sorted((root / ".github" / "prompts").glob("*.prompt.md"))
-    if len(prompt_files) < 9:
-        fail(errors, f"Expected at least 9 prompt files; found {len(prompt_files)}")
+    if len(prompt_files) < 10:
+        fail(errors, f"Expected at least 10 prompt files; found {len(prompt_files)}")
     for path in prompt_files:
         text = path.read_text(encoding="utf-8")
         if "description:" not in text[:200]:
@@ -57,12 +57,12 @@ def validate(root):
             if not re.search(r"^description:\s*.+", text[:300], re.MULTILINE):
                 fail(errors, f"Skill lacks description metadata: {directory.relative_to(root)}")
             skills.append(directory.name)
-    if len(skills) < 29:
-        fail(errors, f"Expected at least 29 skills; found {len(skills)}")
+    if len(skills) < 30:
+        fail(errors, f"Expected at least 30 skills; found {len(skills)}")
 
     workflows = sorted((root / "workflows").glob("*.md"))
-    if len(workflows) < 17:
-        fail(errors, f"Expected at least 17 workflows; found {len(workflows)}")
+    if len(workflows) < 18:
+        fail(errors, f"Expected at least 18 workflows; found {len(workflows)}")
 
     for path in root.rglob("*"):
         if path.is_file() and path.suffix.lower() in {".md", ".json", ".txt"}:

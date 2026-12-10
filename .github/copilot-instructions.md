@@ -42,6 +42,9 @@ Prefer deterministic tools before browser automation:
 - Use `python tools/build_python_app.py --project <dir> --entry <file>` for a preview; add `--apply` only after
   dependencies and the clean build environment are approved.
 - Stop and ask before executing untrusted project scripts or opening external network endpoints.
+- For GitHub publication, use the GitHub Deployment Readiness skill.
+- Public repository creation, push, tag, release and deployment require explicit approval.
+- Never expose or commit authentication tokens. Never force-push or overwrite an existing release.
 
 ## Approval gates
 Stop and request approval for destructive operations, database deletion, unapproved release/deployment, credential changes and modifications outside the authorized scope.

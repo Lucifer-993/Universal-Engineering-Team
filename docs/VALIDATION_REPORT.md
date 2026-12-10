@@ -5,8 +5,11 @@ Status: PASSED
 ## Automated package validation
 - 17 custom agents
 - 29 consolidated skills
-- 9 reusable prompt files
-- 17 workflows
+- 30 consolidated skills
+- 10 reusable prompt files
+- 18 workflows
+- GitHub Deployment Readiness skill and publisher preview available
+- Publisher preview distinguishes existing repositories and existing remotes
 - Required root documents present
 - Relative Markdown links checked
 - GitHub issue, pull request and Actions metadata included

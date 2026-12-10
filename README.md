@@ -22,6 +22,7 @@ A unified, reusable VS Code and GitHub Copilot customization package built from 
 - Deterministic local project auditing
 - Portable EXE build preview and verification workflow
 - End-to-end browser test template
+- GitHub deployment readiness and release workflow
 
 "25x" is not treated as an untested benchmark. The intended increase comes from deeper stack procedures,
 dedicated specialist roles, targeted workflows and measurable verification gates.
@@ -47,4 +48,20 @@ python tools/install_opencode.py --target C:\path\to\project --apply --write-age
 ```
 
 See [OPENCODE.md](OPENCODE.md) for routing and model-configuration notes.
+
+## Publish another project to GitHub
+
+Preview a repository/release plan without changing or publishing anything:
+
+```powershell
+python tools/prepare_github_release.py --project C:\path\to\project --repo owner/repository --tag v1.0.0
+```
+
+Run only after review and explicit approval:
+
+```powershell
+python tools/prepare_github_release.py --project C:\path\to\project --repo owner/repository --tag v1.0.0 --visibility public --publish --confirm-publish owner/repository@public@v1.0.0
+```
+
+The publisher refuses publication when it finds potential secrets/private-key material.
 
