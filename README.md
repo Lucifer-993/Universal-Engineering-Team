@@ -68,8 +68,10 @@ The publisher refuses publication when it finds potential secrets/private-key ma
 
 ---
 
-## Support the Project
+## 💖 Support the Developer & Keep It Free
 
-If this project is useful to you, support its development with [Buy me a Chai](https://sultansingh.in/support/).
+If this toolbox saved your billable hours and improved your workflow, consider supporting development and future maintenance:
 
-For any bug reports or improvement suggestions, please visit [the feedback page](https://sultansingh.in/report/).
+* **Developer:** Ashapura Digitals ([https://bhashya.in/ad](https://bhashya.in/ad))
+* **Support the project:** [Buy me a Chai](https://sultansingh.in/support/)
+* **Bug reports and ideas:** [Report a bug or suggest an improvement](https://sultansingh.in/report/)
