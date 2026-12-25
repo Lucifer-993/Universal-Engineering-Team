@@ -68,10 +68,8 @@ The publisher refuses publication when it finds potential secrets/private-key ma
 
 ---
 
-## 💖 Support the Developer & Keep It Free
+## Support the Project
 
-If this toolbox saved your billable hours and improved your workflow, consider supporting development and future maintenance:
+If this project is useful to you, support its development with [Buy me a Chai](https://sultansingh.in/support/).
 
-* **Developer:** Ashapura Digitals ([https://bhashya.in/ad](https://bhashya.in/ad))
-* **UPI / Support ID:** `sb8045@kotak` (or scan the QR directly inside the app!)
-
+For any bug reports or improvement suggestions, please visit [the feedback page](https://sultansingh.in/report/).
